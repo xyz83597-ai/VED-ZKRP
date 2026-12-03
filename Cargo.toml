@@ -1,0 +1,9 @@
+[package]
+name = "ved_latency_benchmark"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+bulletproofs = "=5.0.0"
+curve25519-dalek = { version = "4.0", features = ["rand_core"] }
+merlin = "3.0"
+rand = "0.8"
